@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T20:26:05.373Z",
+  "generatedAt": "2026-12-06T07:27:06.099Z",
   "company": "CR3@TIX COMPANY",
   "mode": "autonomous-supervised",
   "bossRole": "final_validation_only",
@@ -167,10 +167,10 @@
       "project": "FracassAlarm",
       "score": 50,
       "findings": [
-        "Aucune mise à jour GitHub depuis 60 jours.",
+        "Aucune mise à jour GitHub depuis 61 jours.",
         "Dépôt GitHub absent du registre CR3@TIX Project ou non relié automatiquement."
       ],
-      "stale": 60
+      "stale": 61
     },
     {
       "projectId": "github:1353168640",
@@ -187,10 +187,10 @@
       "project": "CR3ATIX-MULTI-CONTROL",
       "score": 50,
       "findings": [
-        "Aucune mise à jour GitHub depuis 69 jours.",
+        "Aucune mise à jour GitHub depuis 70 jours.",
         "Dépôt GitHub absent du registre CR3@TIX Project ou non relié automatiquement."
       ],
-      "stale": 69
+      "stale": 70
     },
     {
       "projectId": "github:1346365649",
@@ -289,7 +289,7 @@
       "findings": [
         "Dépôt GitHub absent du registre CR3@TIX Project ou non relié automatiquement."
       ],
-      "stale": 17
+      "stale": 18
     },
     {
       "projectId": "github:1366852509",
@@ -326,10 +326,10 @@
       "project": "-il-de-dieu",
       "score": 50,
       "findings": [
-        "Aucune mise à jour GitHub depuis 95 jours.",
+        "Aucune mise à jour GitHub depuis 96 jours.",
         "Dépôt GitHub absent du registre CR3@TIX Project ou non relié automatiquement."
       ],
-      "stale": 95
+      "stale": 96
     },
     {
       "projectId": "github:1351098070",
@@ -346,20 +346,20 @@
       "project": "assistant-jarvis",
       "score": 50,
       "findings": [
-        "Aucune mise à jour GitHub depuis 99 jours.",
+        "Aucune mise à jour GitHub depuis 100 jours.",
         "Dépôt GitHub absent du registre CR3@TIX Project ou non relié automatiquement."
       ],
-      "stale": 99
+      "stale": 100
     },
     {
       "projectId": "github:1342162232",
       "project": "NYXEL-AI",
       "score": 50,
       "findings": [
-        "Aucune mise à jour GitHub depuis 105 jours.",
+        "Aucune mise à jour GitHub depuis 106 jours.",
         "Dépôt GitHub absent du registre CR3@TIX Project ou non relié automatiquement."
       ],
-      "stale": 105
+      "stale": 106
     },
     {
       "projectId": "github:1337729427",
